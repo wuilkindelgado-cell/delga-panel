@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Delga Panel//Recordatorios//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delga · Producción semanal
+X-WR-TIMEZONE:America/Lima
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Lima
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0500
+TZNAME:-05
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sab-temas@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261212T180000
+DTEND;TZID=America/Lima:20261212T190000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:📝 Elegir los 7 temas y pedir los guiones a Claude
+DESCRIPTION:Abre Delga Panel → Plan → Banco de ideas. Elige 7 temas (Delgatronics / Delgafutbol) y pide los 7 guiones.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Elegir los 7 temas y pedir los guiones a Claude
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dom-grabar@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261213T100000
+DTEND;TZID=America/Lima:20261213T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:🎙️ Domingo de producción: grabar los 7 audios
+DESCRIPTION:Graba los 7 guiones en Notas de voz (uno por archivo) y pásalos a sus carpetas. Claude hace los 7 videos.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎙️ Domingo de producción: grabar los 7 audios
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dom-aprobar@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261213T160000
+DTEND;TZID=America/Lima:20261213T170000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:✅ Revisar y aprobar los 7 videos
+DESCRIPTION:Mira los 7 videos y miniaturas. Dile a Claude 'sí, programa la semana'.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ Revisar y aprobar los 7 videos
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dom-tiktok@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261213T180000
+DTEND;TZID=America/Lima:20261213T183000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:📅 Programar los 7 TikToks en TikTok Studio
+DESCRIPTION:YouTube ya queda programado por Claude. Abre tiktok.com/tiktokstudio y programa los 7 con las horas y textos de la lista.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📅 Programar los 7 TikToks en TikTok Studio
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lun-panel@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261214T090000
+DTEND;TZID=America/Lima:20261214T091500
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:📊 Revisar Delga Panel: ¿qué funcionó la semana pasada?
+DESCRIPTION:Mira qué video despegó y qué hora rindió más. El plan de horarios se ajusta solo.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📊 Revisar Delga Panel: ¿qué funcionó la semana pasada?
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-0@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261214T150000
+DTEND;TZID=America/Lima:20261214T160000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:🚀 Sale el video de hoy: responde comentarios 1 hora
+DESCRIPTION:Responder en la primera hora empuja el video en el algoritmo de YouTube y TikTok.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚀 Sale el video de hoy: responde comentarios 1 hora
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-1@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261208T190000
+DTEND;TZID=America/Lima:20261208T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:🚀 Sale el video de hoy: responde comentarios 1 hora
+DESCRIPTION:Responder en la primera hora empuja el video en el algoritmo de YouTube y TikTok.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚀 Sale el video de hoy: responde comentarios 1 hora
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-2@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261209T210000
+DTEND;TZID=America/Lima:20261209T220000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:🚀 Sale el video de hoy: responde comentarios 1 hora
+DESCRIPTION:Responder en la primera hora empuja el video en el algoritmo de YouTube y TikTok.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚀 Sale el video de hoy: responde comentarios 1 hora
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-3@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261210T150000
+DTEND;TZID=America/Lima:20261210T160000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:🚀 Sale el video de hoy: responde comentarios 1 hora
+DESCRIPTION:Responder en la primera hora empuja el video en el algoritmo de YouTube y TikTok.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚀 Sale el video de hoy: responde comentarios 1 hora
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-4@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261211T190000
+DTEND;TZID=America/Lima:20261211T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:🚀 Sale el video de hoy: responde comentarios 1 hora
+DESCRIPTION:Responder en la primera hora empuja el video en el algoritmo de YouTube y TikTok.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚀 Sale el video de hoy: responde comentarios 1 hora
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-5@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261212T150000
+DTEND;TZID=America/Lima:20261212T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:🚀 Sale el video de hoy: responde comentarios 1 hora
+DESCRIPTION:Responder en la primera hora empuja el video en el algoritmo de YouTube y TikTok.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚀 Sale el video de hoy: responde comentarios 1 hora
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-6@delga-panel
+DTSTAMP:20261209T000034Z
+DTSTART;TZID=America/Lima:20261213T150000
+DTEND;TZID=America/Lima:20261213T160000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:🚀 Sale el video de hoy: responde comentarios 1 hora
+DESCRIPTION:Responder en la primera hora empuja el video en el algoritmo de YouTube y TikTok.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚀 Sale el video de hoy: responde comentarios 1 hora
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
